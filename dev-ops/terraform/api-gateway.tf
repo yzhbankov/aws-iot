@@ -20,7 +20,7 @@ resource "aws_api_gateway_rest_api" "iot-api" {
 
 resource "aws_api_gateway_deployment" "deployment" {
   rest_api_id = aws_api_gateway_rest_api.iot-api.id
-  }
+}
 
 resource "aws_lambda_permission" "api-gateway-invoke-iot-thing-lambda" {
   statement_id  = "AllowAPIGatewayInvoke"
