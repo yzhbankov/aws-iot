@@ -3,7 +3,7 @@ output "aws_region" {
 }
 
 output "api_gateway_base_url" {
-  value = aws_api_gateway_deployment.deployment.invoke_url
+  value = "https://${aws_api_gateway_rest_api.iot-api.id}.execute-api.${var.AWS_REGION}.amazonaws.com/prod"
 }
 
 output "dynamodb" {
